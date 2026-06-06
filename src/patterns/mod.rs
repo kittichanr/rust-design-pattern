@@ -1,0 +1,10 @@
+pub mod adapter;
+pub mod builder;
+pub mod composite;
+pub mod facade;
+pub mod factory;
+pub mod iterator;
+pub mod observer;
+pub mod singleton;
+pub mod strategy;
+pub mod strategy_fn;
